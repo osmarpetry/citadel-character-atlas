@@ -27,7 +27,7 @@ jobs:
         run: bun install
 
       - name: Run Chromatic
-        uses: chromaui/action@fadcb6a5065f7ae06c433f5f13edd4aad5184bdd # latest
+        uses: chromaui/action@0d3e4f43ea1ef503ce91c195428961bf55e57300 # latest
         with:
           # 👇 Chromatic projectToken, refer to the manage page to obtain it.
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
